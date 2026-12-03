@@ -290,7 +290,7 @@
 							}
 						},
 						{
-							"name": "Store Watermark Value ",
+							"name": "Store Watermark Value",
 							"type": "SetVariable",
 							"dependsOn": [
 								{
