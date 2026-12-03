@@ -1,0 +1,42 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adf-ksf"
+		},
+		"LS_ADLS_properties_typeProperties_url": {
+			"value": "https://ksfproject.dfs.core.windows.net/"
+		},
+		"LS_AzureDatabricks1_properties_typeProperties_existingClusterId": {
+			"value": "1126-115114-099e2h0b"
+		},
+		"LS_AzureKeyVault1_properties_typeProperties_baseUrl": {
+			"value": "https://care-sync-keyvault0055.vault.azure.net/"
+		},
+		"LS_AzureSQL_Metadata_properties_typeProperties_server": {
+			"value": "ksf-sync.database.windows.net"
+		},
+		"LS_AzureSQL_Metadata_properties_typeProperties_database": {
+			"value": "sqldb-ksf"
+		},
+		"LS_AzureSQL_Metadata_properties_typeProperties_userName": {
+			"value": "ksf"
+		},
+		"LS_SQLServer_properties_typeProperties_server": {
+			"value": "SUFIYAN-0055\\SQLEXPRESS"
+		},
+		"LS_SQLServer_properties_typeProperties_database": {
+			"value": "neondb"
+		},
+		"LS_SQLServer_properties_typeProperties_userName": {
+			"value": "adf_user"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}
