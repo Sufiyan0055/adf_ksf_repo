@@ -136,7 +136,7 @@
 							"userProperties": [],
 							"typeProperties": {
 								"notebookPath": {
-									"value": "/Users/ahmadsufiyan100@@gmail.com/caresync-adb-repo/caresync-adb-repo/Gold/NB_@{item().gold_table_name}",
+									"value": "@concat('/Users/ahmadsufiyan100@gmail.com/caresync-adb-repo/caresync-adb-repo/Gold/NB_', item().gold_table_name)\n",
 									"type": "Expression"
 								}
 							},
@@ -173,7 +173,7 @@
 									{
 										"type": "Query",
 										"text": {
-											"value": "update ctrl.audit_log\nset STATUS = 'SUCCESS', end_time = SYSUTCDATETIME(), records_written = @{activity('Silver to Gold').output.runOutput}\nwhere adf_run_id = '@{pipeline().parameters.adf_run_id}' and table_id = @{item()}.table_id}\n",
+											"value": "update ctrl.audit_log\nset STATUS = 'SUCCESS', end_time = SYSUTCDATETIME(), records_written = @{activity('Silver to Gold').output.runOutput}\nwhere adf_run_id = '@{pipeline().parameters.adf_run_id}' and table_id = @{item().table_id}\n",
 											"type": "Expression"
 										}
 									}
@@ -188,7 +188,7 @@
 		"parameters": {
 			"adf_run_id": {
 				"type": "string",
-				"defaultValue": "a9"
+				"defaultValue": "a10"
 			}
 		},
 		"variables": {
