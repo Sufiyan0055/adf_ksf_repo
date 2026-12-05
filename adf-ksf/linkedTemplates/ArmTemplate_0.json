@@ -610,7 +610,7 @@
 						},
 						"userProperties": [],
 						"typeProperties": {
-							"notebookPath": "/Users/ahmadsufiyan100@gmail.com/caresync-adb-repo/Bronze to Silver",
+							"notebookPath": "/Users/ahmadsufiyan100@gmail.com/caresync-adb-repo/caresync-adb-repo/Bronze to Silver",
 							"baseParameters": {
 								"table_name": {
 									"value": "@activity('Read Table Details').output.firstRow.silver_table_name",
