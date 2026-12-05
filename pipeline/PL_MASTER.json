@@ -17,7 +17,7 @@
 					},
 					"waitOnCompletion": true,
 					"parameters": {
-						"source_system": "neon_sql_server",
+						"source_system": "sql_server",
 						"adf_run_id": {
 							"value": "@pipeline().RunId",
 							"type": "Expression"
