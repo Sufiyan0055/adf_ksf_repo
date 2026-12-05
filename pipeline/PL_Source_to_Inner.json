@@ -321,7 +321,7 @@
 					},
 					"cases": [
 						{
-							"value": "neon_sql_server",
+							"value": "sql_server",
 							"activities": [
 								{
 									"name": "Source to Landing Ingestion",
